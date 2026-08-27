@@ -10,6 +10,6 @@ export const account = new Account(client);
 export const databases = new Databases(client);
 export { ID };
 
-export const DB_ID = '6a7d6dd400270541b24f';
+export const DB_ID = '';
 export const SALES_COLLECTION_ID = 'sales';
 export const SALES_ITEMS_COLLECTION_ID = 'sales_items';
