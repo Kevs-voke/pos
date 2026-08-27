@@ -2,7 +2,7 @@ import { Client, Account, Databases, ID } from 'react-native-appwrite';
 
 const client = new Client()
     .setEndpoint('https://sgp.cloud.appwrite.io/v1')
-    .setProject('6a7ce0f70010bed86d5f')
+    .setProject('')
     .setPlatform('com.gkev.lexwholesale');
 
 export const account = new Account(client);
